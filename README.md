@@ -3,7 +3,7 @@
 [stars-link]: ../../stargazers
 [issues-link]: ../../issues
 [discord-link]: https://discord.gg/5skXfKRytR
-[website-link]: https://spark-games.co.uk
+[website-link]: https://spark-apps.co
 [coffee-link]: https://buymeacoffee.com/spark88
 [release-link]: ../../releases
 [fork-link]: ../../fork
