@@ -8,17 +8,16 @@ async function main() {
     // Create and initialize the FastMCP server
     const server = await startServer();
     
-    // Start the server with SSE transport
+    // Streamable HTTP is the main transport; fastmcp serves SSE at /sse as its fallback
     server.start({
-      transportType: "sse",
-      sse: {
+      transportType: "httpStream",
+      httpStream: {
         port: PORT,
-        endpoint: "/sse",
       },
     });
-    
+
     console.error(`MCP Server running at http://localhost:${PORT}`);
-    console.error(`SSE endpoint: http://localhost:${PORT}/sse`);
+    console.error(`MCP endpoint: http://localhost:${PORT}/mcp`);
   } catch (error) {
     console.error("Failed to start server:", error);
     process.exit(1);
